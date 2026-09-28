@@ -1,4 +1,4 @@
-package com.example.nxtpaperkeyoff;
+package dev.solodev.disable_nxtpaper_key;
 
 import android.Manifest;
 import android.content.ContentResolver;
@@ -23,7 +23,7 @@ import java.util.Locale;
  * and keeps the preset at 2 and tct_nxtpaper_switch_imm at 1.
  */
 public final class Policy {
-    private static final String TAG = "NxtpaperKeyOff";
+    private static final String TAG = "DisableNxtpaperKey";
 
     static final String KEY_STATE = "TSWT_state";
     static final String MODE_SELECT = "tct_nxtpaper_mode_select";

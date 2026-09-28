@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.nxtpaperkeyoff"
+    namespace = "dev.solodev.disable_nxtpaper_key"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.nxtpaperkeyoff"
+        applicationId = "dev.solodev.disable_nxtpaper_key"
         minSdk = 30
         targetSdk = 35
         versionCode = 2

@@ -1,4 +1,4 @@
-package com.example.nxtpaperkeyoff;
+package dev.solodev.disable_nxtpaper_key;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Undoes nxtpaper-key-off.sh: the key activates "Color Paper Mode" again.
+# Undoes disable-key.sh: the key activates "Color Paper Mode" again.
 # Turn off "Protection enabled" in the app first, or the app reverts this at once.
 set -euo pipefail
 adb wait-for-device

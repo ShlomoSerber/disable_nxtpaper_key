@@ -1,7 +1,7 @@
 #!/bin/bash
 # Prints the key settings, the app's permission and whether its service runs.
 set -euo pipefail
-PKG=com.example.nxtpaperkeyoff
+PKG=dev.solodev.disable_nxtpaper_key
 adb wait-for-device
 for k in TSWT_state tct_nxtpaper_mode_select tct_nxtpaper_switch_imm nxtpaper_ink_style_state; do
   echo "$k=$(adb shell settings get secure "$k")"

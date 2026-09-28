@@ -134,4 +134,4 @@ adbd restart.
 
     adb logcat -d | grep NxtpaperComponent      # main buffer lasts a few hours
     adb shell dumpsys settings | grep -i nxtpaper   # shows which package wrote each value
-    adb logcat -d -s NxtpaperKeyOff              # the app's own log tag
+    adb logcat -d -s DisableNxtpaperKey              # the app's own log tag

@@ -1,4 +1,4 @@
-package com.example.nxtpaperkeyoff;
+package dev.solodev.disable_nxtpaper_key;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -23,7 +23,7 @@ import android.util.Log;
  * and applies {@link Policy#enforce} on every change.
  */
 public class GuardService extends Service {
-    private static final String TAG = "NxtpaperKeyOff";
+    private static final String TAG = "DisableNxtpaperKey";
     private static final String CHANNEL_ID = "guard";
     private static final int NOTIF_ID = 1;
 

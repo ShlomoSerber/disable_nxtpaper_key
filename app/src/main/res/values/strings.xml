@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">NXTPAPER Key Off</string>
+    <string name="app_name">Disable NXTPAPER Key</string>
 
     <string name="notif_channel">NXTPAPER key protection</string>
     <string name="notif_title">NXTPAPER key disabled</string>

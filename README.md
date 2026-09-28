@@ -9,7 +9,7 @@ the real fix is a repair. This project makes the key have no effect at all.
 
 It has two parts:
 
-- **The app** (`app/`, package `com.example.nxtpaperkeyoff`). A foreground service
+- **The app** (`app/`, package `dev.solodev.disable_nxtpaper_key`). A foreground service
   that keeps the key neutralized, including after phone calls. This is the main fix.
 - **The scripts** (`scripts/`). One-shot `adb` commands. They are the base layer and
   the fallback when the app is not installed.
@@ -19,12 +19,12 @@ It has two parts:
 1. Connect the phone over USB with USB debugging authorized.
 2. Build and install:
 
-       scripts/build-apk.sh      # writes ~/Downloads/nxtpaper-key-off.apk
+       scripts/build-apk.sh      # writes ~/Downloads/disable_nxtpaper_key.apk
        scripts/install-app.sh    # installs it, grants permissions, opens the app
 
    Without the scripts, install the APK by hand and run:
 
-       adb shell pm grant com.example.nxtpaperkeyoff android.permission.WRITE_SECURE_SETTINGS
+       adb shell pm grant dev.solodev.disable_nxtpaper_key android.permission.WRITE_SECURE_SETTINGS
 
    The grant survives reboots and app updates. Only an uninstall removes it.
 3. In the app, tap **Remove battery restriction** and allow it. TCL kills
@@ -39,7 +39,7 @@ After that there is nothing to do. The permanent notification
   `BOOT_COMPLETED` to it until you open it by hand again.
 - Do not pick a mode in **Settings > NXTPAPER zone** (Max Ink, Ink Paper, Color Paper).
   The app reverts it at once. Without the app, picking a mode gives the key its
-  effect back; run `scripts/nxtpaper-key-off.sh` again.
+  effect back; run `scripts/disable-key.sh` again.
 
 ## If the mode dialog appears (three modes, no close button)
 
@@ -49,7 +49,7 @@ phone call ends (see `docs/ARCHITECTURE.md`). Do not pick a mode. To close it:
 - In the app: tap **Fix now**.
 - Without a PC: move the physical key to ON and back to OFF. The real OFF event
   closes the dialog.
-- With a PC: `scripts/nxtpaper-modal-close.sh`.
+- With a PC: `scripts/close-dialog.sh`.
 
 ## Check
 
@@ -60,18 +60,18 @@ permission granted, service running.
 
 ## Use the key again
 
-Turn off **Protection enabled** in the app, then run `scripts/nxtpaper-key-restore.sh`
+Turn off **Protection enabled** in the app, then run `scripts/enable-key.sh`
 or pick a mode in Settings > NXTPAPER zone.
 
 ## Scripts
 
 | Script | What it does |
 |---|---|
-| `scripts/nxtpaper-key-off.sh` | Writes the settings that make the key a no-op. Survives reboots, no process needed. Leaves the post-call dialog hole open. |
-| `scripts/nxtpaper-key-restore.sh` | Gives the key its effect back (preset Color Paper). |
-| `scripts/nxtpaper-modal-close.sh` | Closes the mode dialog by writing `TSWT_state=0`. |
+| `scripts/disable-key.sh` | Writes the settings that make the key a no-op. Survives reboots, no process needed. Leaves the post-call dialog hole open. |
+| `scripts/enable-key.sh` | Gives the key its effect back (preset Color Paper). |
+| `scripts/close-dialog.sh` | Closes the mode dialog by writing `TSWT_state=0`. |
 | `scripts/status.sh` | Prints settings, permission and service state. |
-| `scripts/build-apk.sh` | Builds the debug APK into `~/Downloads/nxtpaper-key-off.apk`. |
+| `scripts/build-apk.sh` | Builds the debug APK into `~/Downloads/disable_nxtpaper_key.apk`. |
 | `scripts/install-app.sh` | Installs the APK, grants permissions, opens the app. |
 
 `tools/grabkey/grabkey.c` is an optional kernel-level blocker for testing and for

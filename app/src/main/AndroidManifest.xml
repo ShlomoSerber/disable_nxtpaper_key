@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Granted once over adb: pm grant com.example.nxtpaperkeyoff android.permission.WRITE_SECURE_SETTINGS -->
+    <!-- Granted once over adb: pm grant dev.solodev.disable_nxtpaper_key android.permission.WRITE_SECURE_SETTINGS -->
     <uses-permission
         android:name="android.permission.WRITE_SECURE_SETTINGS"
         tools:ignore="ProtectedPermissions" />

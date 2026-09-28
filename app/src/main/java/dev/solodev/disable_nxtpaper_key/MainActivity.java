@@ -1,4 +1,4 @@
-package com.example.nxtpaperkeyoff;
+package dev.solodev.disable_nxtpaper_key;
 
 import android.Manifest;
 import android.app.Activity;
@@ -17,7 +17,7 @@ import android.widget.Toast;
 
 public class MainActivity extends Activity {
     private static final String GRANT_CMD =
-            "adb shell pm grant com.example.nxtpaperkeyoff android.permission.WRITE_SECURE_SETTINGS";
+            "adb shell pm grant dev.solodev.disable_nxtpaper_key android.permission.WRITE_SECURE_SETTINGS";
 
     private TextView status;
     private TextView values;
