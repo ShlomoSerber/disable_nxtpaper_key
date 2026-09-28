@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NXTPAPER Key Off</string>
+
+    <string name="notif_channel">NXTPAPER key protection</string>
+    <string name="notif_title">NXTPAPER key disabled</string>
+    <string name="notif_text">Watching TSWT_state. Tap to see the status.</string>
+
+    <string name="intro">Disables the faulty NXTPAPER key. Keeps TSWT_state at 0 and the key preset at the normal theme, so the display mode never changes and the mode dialog never appears after a phone call.</string>
+    <string name="protection_switch">Protection enabled</string>
+    <string name="fix_now">Fix now (closes the dialog if it is open)</string>
+    <string name="battery_button">Remove battery restriction</string>
+    <string name="refresh_button">Refresh</string>
+    <string name="grant_title">Permission (once, with the phone connected over USB):</string>
+    <string name="copy_command">Copy command</string>
+    <string name="log_title">Log:</string>
+
+    <string name="toast_nothing_to_fix">Nothing to fix</string>
+    <string name="toast_command_copied">Command copied</string>
+
+    <string name="status_permission">WRITE_SECURE_SETTINGS permission: %1$s</string>
+    <string name="status_permission_ok">OK</string>
+    <string name="status_permission_missing">MISSING (run the command below)</string>
+    <string name="status_protection">Protection: %1$s</string>
+    <string name="status_enabled">enabled</string>
+    <string name="status_disabled">disabled</string>
+    <string name="status_service">Service: %1$s</string>
+    <string name="status_running">running</string>
+    <string name="status_stopped">stopped</string>
+    <string name="status_battery">Battery unrestricted: %1$s</string>
+    <string name="status_battery_yes">yes</string>
+    <string name="status_battery_no">no (recommended)</string>
+
+    <string name="values_format">TSWT_state = %1$d  (expected 0)\ntct_nxtpaper_mode_select = %2$d  (expected 2)\ntct_nxtpaper_switch_imm = %3$d  (expected 1)</string>
+</resources>
