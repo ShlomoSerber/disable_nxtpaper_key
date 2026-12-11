@@ -9,13 +9,13 @@ It describes the project as it is now; git history keeps how it got here.
 
 ## Phone state (last checked 2026-09-23)
 
-- The phone runs the earlier app, version 1.0, under the package `com.example.nxtpaperkeyoff`, with the permission granted and the service running. Version 1.1 is not installed.
+- The phone runs the earlier app, version 1.0, under a package whose name ends in `.nxtpaperkeyoff`, with the permission granted and the service running. Version 1.1 is not installed.
 - Settings: `TSWT_state=0`, `tct_nxtpaper_mode_select=2`, `tct_nxtpaper_switch_imm=1`, `nxtpaper_ink_style_state=0`.
 - Unknown: whether the user tapped "Remove battery restriction".
 
 ## Open
 
-- Install 1.1 on the phone: `scripts/build-apk.sh && scripts/install-app.sh`. The new package is a separate app: the script grants it the permission and then uninstalls `com.example.nxtpaperkeyoff`. Until then the 1.0 app keeps protecting the phone.
+- Install 1.1 on the phone: `scripts/build-apk.sh && scripts/install-app.sh`. The new package is a separate app: the script grants it the permission and then uninstalls the 1.0 package. Until then the 1.0 app keeps protecting the phone.
 - Not tested: service start after a real reboot (`BOOT_COMPLETED`). The receiver is registered and the app is not in the stopped state, so it should work.
 - Not tested on the device: closing the dialog by moving the key ON then OFF (verified in code only).
 - Not confirmed with the user: whether the post-call dialog has stayed away.
