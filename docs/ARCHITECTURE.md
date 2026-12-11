@@ -112,7 +112,7 @@ app update restarted the service and kept the grant.
 | `grabkey` (`EVIOCGRAB` on `tswt`) as the main fix | Works while alive, but runs in adbd's cgroup (`/sys/fs/cgroup/system/uid_0/pid_<adbd>`, `system:system` 775). A `shell` process cannot move out. init kills the cgroup when adbd restarts on any USB state change. Wireless debugging prevents that restart but turns off on Wi-Fi change and reboot. |
 | Remap key codes in the kernel (`setkeycode`) | The `tswt` driver does not support it. |
 | `persist.*` property that makes SystemUI ignore the key | `shell` cannot write `persist.*` properties. |
-| `nxtpaper_is_applying_theme=1` to make SystemUI ignore the key | Investigated; superseded by preset 2. |
+| `nxtpaper_is_applying_theme=1` to make SystemUI ignore the key | Not needed: preset 2 covers it. |
 | Bogus `nxtpaper_ink_style_state` so the post-call check fails | The first ON re-applies theme 0 and resets it. |
 | Disable the phone-state callback | `Y.N0()` is hard-coded `true`. |
 | Stop PhoneWindowManager writing `TSWT_state` | No gate except factory mode and monkey. |
